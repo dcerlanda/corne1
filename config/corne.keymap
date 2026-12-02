@@ -25,11 +25,11 @@
 &kp ESCAPE  &kp Q           &kp W           &kp E               &kp R             &kp T        &kp Y    &kp U              &kp I                &kp O            &kp P               &kp LEFT_BRACKET
 &kp TAB     &mt A LEFT_GUI  &mt S LEFT_ALT  &mt D LEFT_CONTROL  &mt F LEFT_SHIFT  &kp G        &kp H    &mt J RIGHT_SHIFT  &mt K RIGHT_CONTROL  &mt L RIGHT_ALT  &mt SEMI RIGHT_GUI  &kp SQT
 &kp DEL     &kp Z           &kp X           &kp C               &kp V             &kp B        &kp N    &kp M              &kp COMMA            &kp DOT          &kp FSLH            &kp BACKSLASH
-                                            &kp LGUI            &mo 1             &kp SPACE    &kp RET  &mo 2              &kp RALT
+                                            &mo 2               &mo 1             &kp SPACE    &kp RET  &kp BACKSPACE      &mo 3
             >;
         };
 
-        lower_layer {
+        num {
             display-name = "Lower Layer";
 
             // -----------------------------------------------------------------------------------------
@@ -46,7 +46,7 @@
             >;
         };
 
-        raise_layer {
+        nav {
             display-name = "Raise Layer";
 
             // -----------------------------------------------------------------------------------------
@@ -63,7 +63,7 @@
             >;
         };
 
-        layer_3 {
+        sym {
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
