@@ -13,7 +13,7 @@
     combos {
         compatible = "zmk,combos";
 
-        CAPS-ON {
+        CAPSI-ON {
             bindings = <&kp CAPSLOCK>;
             key-positions = <16 19>;
         };
