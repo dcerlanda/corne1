@@ -19,6 +19,20 @@
         };
     };
 
+    behaviors {
+        home_row_mod: home_row_mod {
+            compatible = "zmk,behavior-hold-tap";
+            label = "HOME_ROW_MOD";
+            bindings = <&kp>, <&kp>;
+
+            #binding-cells = <2>;
+            flavor = "balanced";
+            tapping-term-ms = <200>;
+            require-prior-idle-ms = <125>;
+            quick-tap-ms = <175>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
