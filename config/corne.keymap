@@ -10,7 +10,14 @@
 #include <dt-bindings/zmk/pointing.h>
 
 / {
-    combos { compatible = "zmk,combos"; };
+    combos {
+        compatible = "zmk,combos";
+
+        CAPSI {
+            bindings = <&kp CAPSLOCK>;
+            key-positions = <16 19>;
+        };
+    };
 
     keymap {
         compatible = "zmk,keymap";
