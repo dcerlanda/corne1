@@ -49,10 +49,10 @@
             //                    | GUI |     | SPC |   | ENT |     | ALT |
 
             bindings = <
-&none  &none  &mkp LCLK       &mmv MOVE_UP    &mkp RCLK        &msc SCRL_UP       &kp LG(C)  &kp PAGE_UP     &kp UP_ARROW    &kp PAGE_DOWN    &kp HOME  &none
-&none  &none  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &msc SCRL_DOWN     &kp LG(V)  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp END   &none
-&none  &none  &none           &none           &msc SCRL_LEFT   &msc SCRL_RIGHT    &kp LG(X)  &none           &none           &none            &none     &none
-                              &trans          &trans           &trans             &trans     &trans          &trans
+&none  &none           &mkp LCLK       &mmv MOVE_UP    &mkp RCLK        &msc SCRL_UP       &kp LG(C)  &kp PAGE_UP     &kp UP_ARROW    &kp PAGE_DOWN    &kp HOME  &none
+&none  &kp LEFT_SHIFT  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &msc SCRL_DOWN     &kp LG(V)  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp END   &none
+&none  &none           &none           &none           &msc SCRL_LEFT   &msc SCRL_RIGHT    &kp LG(X)  &none           &none           &none            &none     &none
+                                       &trans          &trans           &trans             &trans     &trans          &trans
             >;
         };
 
@@ -68,7 +68,7 @@
         NUMBERS {
             bindings = <
 &trans  &kp F1  &kp F2   &kp F3   &kp F4   &bt BT_SEL 0    &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp MINUS     &kp STAR   &kp EQUAL
-&trans  &kp F5  &kp F6   &kp F7   &kp F8   &bt BT_SEL 1    &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp PLUS      &kp SLASH  &trans
+&trans  &kp F5  &kp F6   &kp F7   &kp F8   &bt BT_SEL 1    &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp PLUS      &kp SLASH  &kp DELETE
 &trans  &kp F9  &kp F10  &kp F11  &kp F12  &bt BT_SEL 2    &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_0  &kp DOT    &trans
                          &trans   &trans   &trans          &trans        &trans        &trans
             >;
